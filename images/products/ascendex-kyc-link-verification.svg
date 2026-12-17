@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420">
+<rect width="800" height="420" fill="#EDE9FE"/>
+<circle cx="349" cy="257" r="10" fill="#7E22CE" opacity="0.55"/><circle cx="522" cy="86" r="14" fill="#A855F7" opacity="0.55"/><circle cx="135" cy="175" r="18" fill="#6B21A8" opacity="0.55"/><circle cx="308" cy="264" r="22" fill="#7C3AED" opacity="0.55"/><circle cx="481" cy="93" r="26" fill="#6D28D9" opacity="0.55"/><circle cx="654" cy="182" r="30" fill="#8B5CF6" opacity="0.55"/>
+<rect x="250" y="90" width="300" height="240" rx="24" fill="#ffffff" stroke="#7E22CE" stroke-width="6"/>
+<text x="400" y="205" font-family="Arial, sans-serif" font-size="64" font-weight="bold" fill="#7E22CE" text-anchor="middle">AKL</text>
+<text x="400" y="265" font-family="Arial, sans-serif" font-size="30" fill="#4C1D95" text-anchor="middle">KYC Link Verified</text>
+<path d="M150 330 L400 210 L650 330" stroke="#7C3AED" stroke-width="5" fill="none" opacity="0.7"/>
+</svg>
